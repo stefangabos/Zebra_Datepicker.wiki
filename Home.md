@@ -31,3 +31,11 @@ $('#datepickbtn').click(function(e) {
 
 });
 ```
+
+### Correct positioning of date picker icons attached to elements that were hidden at the time of initialisation
+
+```js
+// once $('#element') is made visible
+var dp = $('#element').data('Zebra_DatePicker');
+dp.update();
+```
